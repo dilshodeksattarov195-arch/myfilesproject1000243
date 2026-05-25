@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "clustersalculate",
+        "uuid": 87480,
+        "checksum": "ipopq"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
